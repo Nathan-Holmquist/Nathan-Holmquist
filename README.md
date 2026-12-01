@@ -4,5 +4,4 @@ I like programing, recently got into using java, I enjoy all aspects of Computer
 I am currently working on an app for the apple app store.
 ## Want to get in touch?
 Email me at nholmquist50@gmail.com
-## My Skills
-[![My Skills](https://skillicons.dev/icons?i=java,py,git,linux,arduino&perline=5)](https://skillicons.dev)
+
